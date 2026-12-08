@@ -4,7 +4,7 @@ import { WorkSection } from "@/components/sections/work"
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "AI-powered applications and prototypes built by Alex Mettenheimer, including Cold DM Kit and Content AI Script Generator.",
+    "AI-powered applications and prototypes built by Alex Mettenheimer, including Outwrite and Cold DM Kit.",
 }
 
 export default function WorkPage() {

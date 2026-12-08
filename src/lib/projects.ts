@@ -15,6 +15,17 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "Outwrite",
+    problem:
+      "AI-written sales outreach tends to sound generic, not like the salesperson sending it.",
+    solution:
+      "A local-first outbound workspace that learns a writing profile from your own samples, then drafts cold emails, follow-ups and LinkedIn messages in that voice, with quality checks and a saved-draft library. Includes a demo mode that runs without an API key.",
+    stack: ["Next.js", "TypeScript", "OpenAI API", "Tailwind", "Vitest"],
+    liveUrl: "https://outwrite-rho.vercel.app/",
+    githubUrl: "https://github.com/alexmett1/outwrite",
+    featured: true,
+  },
+  {
     title: "Cold DM Kit",
     problem:
       "Writing personalized cold outreach by hand is slow and hard to keep consistent.",
@@ -22,16 +33,6 @@ export const projects: Project[] = [
       "An AI-assisted outreach drafting tool built to experiment with prompt engineering and subscription gating logic.",
     stack: ["Next.js", "OpenAI API", "Stripe", "Clerk"],
     liveUrl: "https://colddm-kit.vercel.app/",
-    featured: true,
-  },
-  {
-    title: "Content AI Script Generator",
-    problem:
-      "Turning ideas into structured short-form scripts takes repeated manual drafting.",
-    solution:
-      "An AI-assisted script generation tool built to experiment with prompt engineering and structured content output.",
-    stack: ["Next.js", "OpenAI API", "Tailwind"],
-    liveUrl: "https://content-scripting-saas.vercel.app/",
     featured: true,
   },
   {

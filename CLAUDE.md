@@ -1,13 +1,13 @@
 # Antigravity — Personal Website
 
 ## Project Goal
-Professional multi-page personal website for Alex Mettenheimer. Off-white + neon red minimalistic aesthetic using Next.js App Router + Tailwind v4 + shadcn/ui.
+Professional personal portfolio for Alex Mettenheimer, aimed at founders and hiring managers at early-stage (YC-backed) startups. Positions Alex across business operations, AI implementation and product execution. Off-white + muted blue, minimal aesthetic using Next.js App Router + Tailwind v4 + shadcn/ui.
 
 ## Tech Stack
 - **Framework**: Next.js 16 (App Router, `src/` directory)
 - **Styling**: Tailwind CSS v4 (CSS-first config in `globals.css`)
-- **UI**: shadcn/ui components + custom 21st.dev-inspired components
-- **Animation**: framer-motion
+- **UI**: shadcn/ui components + custom components
+- **Animation**: framer-motion (nav active indicator only)
 - **Icons**: lucide-react
 - **Language**: TypeScript (strict)
 
@@ -15,46 +15,52 @@ Professional multi-page personal website for Alex Mettenheimer. Off-white + neon
 ### Colors
 | Token | Value | Usage |
 |-------|-------|-------|
-| `primary` / `accent` | `#FF1F3D` (neon red) | Borders, hover, glows, active states, CTAs |
-| `background` | `#FAFAF8` (off-white) | Page backgrounds |
-| `foreground` | `#1A1A1A` (near-black) | Body text |
+| `primary` / `accent` / `ring` | `#34557A` (muted blue) | Links, active states, CTAs, focus rings |
+| `accent-soft` | `#EAF0F6` | Tech chips, active nav pill, selection |
+| `background` | `#F8F8F5` (off-white) | Page backgrounds |
+| `foreground` | `#202020` (charcoal) | Body text |
 | `card` | `#FFFFFF` | Card backgrounds |
-| `muted` | `#F0F0EC` | Secondary surfaces |
-| `muted-foreground` | `#6B6B6B` | Secondary text |
-| `border` | `#E0E0DC` | Dividers, card borders |
+| `muted` | `#F1F1EC` | Secondary surfaces |
+| `muted-foreground` | `#5F5F5F` | Secondary text (AA contrast) |
+| `border` | `#E2E2DC` | Dividers, card borders |
 
 ### Rules
-- Use `text-primary` / `border-primary` for neon red accents
-- No rainbow gradients. Only subtle neon glow allowed
+- Use theme tokens (`text-primary`, `bg-accent-soft`, etc.), never hard-coded hex values
+- No gradients, glows or decorative background effects; minimal shadows
 - No dark mode — light theme only
-- Animations: subtle, never overwhelming
-- No exaggerated claims in content
+- Animations: minimal and functional
+- No exaggerated claims, invented metrics, dates, links or screenshots in content
+- Keep links keyboard-accessible with visible `focus-visible` rings
 
 ## File Structure
 ```
 src/
   app/                    # App Router pages
     globals.css           # Tailwind v4 theme tokens
-    layout.tsx            # Root layout (NavBar + Footer)
-    page.tsx              # Home
-    about/page.tsx
-    experience/page.tsx
-    projects/page.tsx
-    contact/page.tsx
+    layout.tsx            # Root layout (metadata, skip link, NavBar, Footer)
+    page.tsx              # Home: Hero → Experience → Work → Capabilities → About → Contact
+    about/page.tsx        # About + Capabilities sections
+    experience/page.tsx   # Experience section
+    projects/page.tsx     # "Work" route
+    contact/page.tsx      # Contact section
   components/
+    sections/             # Page sections, shared by home and the routes
+      hero.tsx, experience.tsx, work.tsx, project-card.tsx,
+      capabilities.tsx, about.tsx, contact.tsx, section-heading.tsx
     ui/                   # UI primitives (shadcn + custom)
       button.tsx          # shadcn Button
-      background-paths.tsx
       tubelight-navbar.tsx
-      hyper-text.tsx
-      star-button.tsx
     footer.tsx            # Site footer
   lib/
     utils.ts              # cn() utility
-    projects.ts           # Project data source (oldest → newest)
+    projects.ts           # Project data (featured + additional). Optional fields render only when set
+    site.ts               # Résumé URL + contact/social links
+public/
+  alex.jpg                # Headshot
+  AlexMettResume.pdf      # Résumé (linked from nav + hero)
 ```
 
-## Adding New 21st.dev Components
+## Adding New Components
 1. Create file in `src/components/ui/`
 2. Add `"use client"` directive if using hooks/framer-motion
 3. Replace default colors with theme tokens (`text-primary`, `bg-background`, etc.)

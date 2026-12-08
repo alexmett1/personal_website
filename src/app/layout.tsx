@@ -14,9 +14,21 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 })
 
+const title = "Alex Mettenheimer | Business, AI & Operations"
+const description =
+  "Explore Alex Mettenheimer's professional experience, AI-powered applications, business automation projects and operational problem-solving."
+
 export const metadata: Metadata = {
-  title: "Alex Mettenheimer — Sales Professional",
-  description: "Sales professional exploring AI-powered tools and modern technical workflows.",
+  title: {
+    default: title,
+    template: "%s | Alex Mettenheimer",
+  },
+  description,
+  openGraph: {
+    title,
+    description,
+    type: "website",
+  },
 }
 
 export default function RootLayout({
@@ -29,8 +41,14 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-md focus:bg-card focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-foreground focus:ring-2 focus:ring-ring"
+        >
+          Skip to content
+        </a>
         <NavBar />
-        <main>{children}</main>
+        <main id="main">{children}</main>
         <Footer />
       </body>
     </html>

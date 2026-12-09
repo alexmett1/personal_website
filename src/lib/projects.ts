@@ -1,8 +1,8 @@
 /**
- * The Outwrite repo is private: github.com/alexmett1/outwrite returns 404 to
- * signed-out visitors. Set to true only after the repo is made public.
+ * Shows the Outwrite code link. The repo was made public on 2026-12-08;
+ * set back to false if it ever goes private again.
  */
-export const showOutwriteRepo = false
+export const showOutwriteRepo = true
 
 export interface ProjectImage {
   src: string

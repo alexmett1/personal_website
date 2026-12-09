@@ -23,11 +23,11 @@ export function AboutSection({ as = "h2" }: { as?: "h1" | "h2" }) {
             can&apos;t verify facts, and it has no outside users yet.
           </p>
           <p className="text-foreground">
-            I&apos;m looking to join an early-stage startup in an entry-level or
-            associate-level role. I want to apply my commercial experience, grow my technical
-            and analytical skills, and take on more ownership of business problems. Roles I&apos;m
-            targeting include Implementation Associate, Deployment Specialist, AI Operations
-            Associate, Business Operations Associate and Founder&apos;s Associate.
+            I&apos;m looking to join an early-stage startup in an associate-level role. I
+            want to apply my commercial experience, grow my technical and analytical skills,
+            and take on more ownership of business problems. Roles I&apos;m targeting include
+            Implementation Associate, Deployment Specialist, AI Operations Associate,
+            Business Operations Associate and Founder&apos;s Associate.
           </p>
         </div>
       </div>

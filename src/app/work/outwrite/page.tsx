@@ -161,14 +161,14 @@ export default function OutwriteCaseStudy() {
             latency.
           </p>
           <p>
-            What exists today: a public live demo, 59 automated tests, and CI that runs typecheck,
+            What exists today: a public live demo, 61 automated tests, and CI that runs typecheck,
             lint, tests and a production build on every push to main.
           </p>
         </Section>
 
         <Section title="Testing">
           <p>
-            59 Vitest tests cover storage and recovery from corrupt data, input validation, every
+            61 Vitest tests cover storage and recovery from corrupt data, input validation, every
             quality check, the demo-mode drafter, and the AI routes end to end with a mocked
             provider. That includes rate limits, oversized input, and a prompt-injection attempt
             staying inside the reference block.

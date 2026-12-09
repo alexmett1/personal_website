@@ -3,7 +3,7 @@ import { SectionHeading } from "./section-heading"
 
 const metrics = [
   { value: "108%", label: "Quota attainment" },
-  { value: "$20K+", label: "Quarterly MRR" },
+  { value: "$30K+", label: "Quarterly MRR" },
   { value: "Top 2", label: "Among 10 representatives" },
 ]
 

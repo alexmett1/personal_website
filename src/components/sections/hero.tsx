@@ -1,4 +1,5 @@
 import Image from "next/image"
+import Link from "next/link"
 import { ArrowRight, FileText } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { RESUME_URL } from "@/lib/site"
@@ -24,9 +25,9 @@ export function HeroSection() {
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Button asChild size="lg" className="rounded-full px-6">
-              <a href="#work">
+              <Link href="/#work">
                 Explore my work <ArrowRight size={16} aria-hidden="true" />
-              </a>
+              </Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="rounded-full px-6 bg-card hover:bg-muted hover:text-foreground">
               <a href={RESUME_URL} target="_blank" rel="noopener noreferrer">

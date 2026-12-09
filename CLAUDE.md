@@ -38,10 +38,9 @@ src/
   app/                    # App Router pages
     globals.css           # Tailwind v4 theme tokens
     layout.tsx            # Root layout (metadata, skip link, NavBar, Footer)
-    page.tsx              # Home: Hero → Experience → Work → Capabilities → About → Contact
+    page.tsx              # Home: Hero → Experience → Work (#work, the only Work location; /projects redirects here) → Capabilities → About → Contact
     about/page.tsx        # About + Capabilities sections
     experience/page.tsx   # Experience section
-    projects/page.tsx     # "Work" route
     contact/page.tsx      # Contact section
   components/
     sections/             # Page sections, shared by home and the routes
@@ -53,11 +52,11 @@ src/
     footer.tsx            # Site footer
   lib/
     utils.ts              # cn() utility
-    projects.ts           # Project data (featured + additional). Optional fields render only when set
+    projects.ts           # Project data + showOutwriteRepo flag. Optional fields render only when set
     site.ts               # Résumé URL + contact/social links
 public/
   alex.jpg                # Headshot
-  Alex_Mett_Resume.pdf    # Résumé (linked from nav + hero)
+  Alex_Mettenheimer_Resume.pdf  # Résumé (nav + hero; old name redirects in next.config.ts)
 ```
 
 ## Adding New Components

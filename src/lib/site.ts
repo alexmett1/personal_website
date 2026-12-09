@@ -1,6 +1,6 @@
 import { Github, Linkedin, Mail } from "lucide-react"
 
-export const RESUME_URL = "/Alex_Mett_Resume.pdf"
+export const RESUME_URL = "/Alex_Mettenheimer_Resume.pdf"
 
 export const socials = [
   {

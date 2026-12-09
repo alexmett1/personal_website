@@ -1,12 +1,11 @@
 import Image from "next/image"
 import { ArrowUpRight, BookOpen, Github } from "lucide-react"
 import type { Project } from "@/lib/projects"
-import { cn } from "@/lib/utils"
 
 const linkClass =
   "inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline underline-offset-4 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
 
-export function ProjectCard({ project, compact = false }: { project: Project; compact?: boolean }) {
+export function ProjectCard({ project }: { project: Project }) {
   const links = [
     project.caseStudyUrl && { href: project.caseStudyUrl, label: "Case study", icon: BookOpen },
     { href: project.liveUrl, label: "Live demo", icon: ArrowUpRight },
@@ -15,7 +14,7 @@ export function ProjectCard({ project, compact = false }: { project: Project; co
 
   return (
     <article className="flex flex-col rounded-xl border border-border bg-card overflow-hidden">
-      {project.image && !compact && (
+      {project.image && (
         <Image
           src={project.image}
           alt={`Screenshot of ${project.title}`}
@@ -24,12 +23,12 @@ export function ProjectCard({ project, compact = false }: { project: Project; co
           className="w-full aspect-[16/10] object-cover border-b border-border"
         />
       )}
-      <div className={cn("flex flex-1 flex-col", compact ? "p-5" : "p-6 sm:p-8")}>
-        <h3 className={cn("font-semibold text-foreground", compact ? "text-base" : "text-xl")}>
+      <div className="flex flex-1 flex-col p-6 sm:p-8">
+        <h3 className="text-xl font-semibold text-foreground">
           {project.title}
         </h3>
 
-        {project.problem && !compact ? (
+        {project.problem ? (
           <dl className="mt-4 space-y-4">
             <div>
               <dt className="text-xs font-medium uppercase tracking-[0.12em] text-muted-foreground">Problem</dt>

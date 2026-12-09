@@ -1,14 +1,15 @@
 import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/metadata"
 import Image from "next/image"
 import Link from "next/link"
 import { ArrowLeft, ArrowUpRight, Github, PlayCircle } from "lucide-react"
 import { outwrite } from "@/lib/projects"
 
-export const metadata: Metadata = {
-  title: "Outwrite case study",
-  description:
-    "Outwrite drafts outreach in the sender's own voice. The bottleneck, design trade-offs, guardrails, testing and honest status of an independent AI project.",
-}
+const title = "Outwrite case study"
+const description =
+  "Outwrite drafts outreach in the sender's own voice. The bottleneck, design trade-offs, guardrails, testing and honest status of an independent AI project."
+
+export const metadata: Metadata = pageMetadata(title, description, "/work/outwrite")
 
 const linkClass =
   "inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline underline-offset-4 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"

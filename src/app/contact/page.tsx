@@ -1,10 +1,12 @@
 import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/metadata"
 import { ContactSection } from "@/components/sections/contact"
 
-export const metadata: Metadata = {
-  title: "Contact",
-  description: "Contact Alex Mettenheimer about Implementation Associate, Deployment Specialist and Customer Success Engineer roles. Email, LinkedIn or GitHub.",
-}
+const title = "Contact"
+const description =
+  "Contact Alex Mettenheimer about Implementation Associate, Deployment Specialist and Customer Success Engineer roles. Email, LinkedIn or GitHub."
+
+export const metadata: Metadata = pageMetadata(title, description, "/contact")
 
 export default function ContactPage() {
   return (

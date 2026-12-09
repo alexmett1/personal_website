@@ -19,6 +19,7 @@ const description =
   "Former Lumen account executive, top 2 of 10 reps at 108% of quota, now building AI workflow tools. Open to Implementation Associate and Deployment Specialist roles."
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://alexmettenheimer.com"),
   title: {
     default: title,
     template: "%s | Alex Mettenheimer",
@@ -28,6 +29,13 @@ export const metadata: Metadata = {
     title,
     description,
     type: "website",
+    url: "/",
+    siteName: "Alex Mettenheimer",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
   },
 }
 

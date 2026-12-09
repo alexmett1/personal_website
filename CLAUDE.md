@@ -38,6 +38,7 @@ src/
   app/                    # App Router pages
     globals.css           # Tailwind v4 theme tokens
     layout.tsx            # Root layout (metadata, skip link, NavBar, Footer)
+    opengraph-image.tsx   # Shared Open Graph image (next/og); token hex values written out
     page.tsx              # Home: Hero → Experience → Work (#work, the only Work location; /projects redirects here) → Approach → About → Contact
     about/page.tsx        # About section
     experience/page.tsx   # Experience section
@@ -54,6 +55,7 @@ src/
     utils.ts              # cn() utility
     projects.ts           # Project data + showOutwriteRepo flag. Optional fields render only when set
     site.ts               # Résumé URL + contact/social links
+    metadata.ts           # pageMetadata(): per-page title, description, OG + Twitter with the shared image
 public/
   alex.jpg                # Headshot
   Alex_Mettenheimer_Resume.pdf  # Résumé (nav + hero; old name redirects in next.config.ts)

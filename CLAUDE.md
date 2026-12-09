@@ -57,7 +57,7 @@ src/
     site.ts               # Résumé URL + contact/social links
 public/
   alex.jpg                # Headshot
-  AlexMettResume.pdf      # Résumé (linked from nav + hero)
+  Alex_Mett_Resume.pdf    # Résumé (linked from nav + hero)
 ```
 
 ## Adding New Components

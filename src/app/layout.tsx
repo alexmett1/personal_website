@@ -14,9 +14,9 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 })
 
-const title = "Alex Mettenheimer | Business, AI & Operations"
+const title = "Alex Mettenheimer | AI Implementation & Deployment"
 const description =
-  "Explore Alex Mettenheimer's professional experience, AI-powered applications, business automation projects and operational problem-solving."
+  "Former Lumen account executive, top 2 of 10 reps at 108% of quota, now building AI workflow tools. Open to Implementation Associate and Deployment Specialist roles."
 
 export const metadata: Metadata = {
   title: {

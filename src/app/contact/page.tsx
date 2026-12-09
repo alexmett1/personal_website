@@ -3,7 +3,7 @@ import { ContactSection } from "@/components/sections/contact"
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Get in touch with Alex Mettenheimer by email, LinkedIn or GitHub.",
+  description: "Contact Alex Mettenheimer about Implementation Associate, Deployment Specialist and Customer Success Engineer roles. Email, LinkedIn or GitHub.",
 }
 
 export default function ContactPage() {

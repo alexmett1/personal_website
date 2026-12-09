@@ -38,14 +38,14 @@ src/
   app/                    # App Router pages
     globals.css           # Tailwind v4 theme tokens
     layout.tsx            # Root layout (metadata, skip link, NavBar, Footer)
-    page.tsx              # Home: Hero → Experience → Work (#work, the only Work location; /projects redirects here) → Capabilities → About → Contact
-    about/page.tsx        # About + Capabilities sections
+    page.tsx              # Home: Hero → Experience → Work (#work, the only Work location; /projects redirects here) → Approach → About → Contact
+    about/page.tsx        # About section
     experience/page.tsx   # Experience section
     contact/page.tsx      # Contact section
   components/
     sections/             # Page sections, shared by home and the routes
       hero.tsx, experience.tsx, work.tsx, project-card.tsx,
-      capabilities.tsx, about.tsx, contact.tsx, section-heading.tsx
+      approach.tsx ("How I evaluate problems"), about.tsx, contact.tsx, section-heading.tsx
     ui/                   # UI primitives (shadcn + custom)
       button.tsx          # shadcn Button
       tubelight-navbar.tsx

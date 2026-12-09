@@ -12,7 +12,7 @@ const navItems = [
   { name: "Home", url: "/", icon: Home },
   { name: "Work", url: "/#work", icon: Briefcase },
   { name: "About", url: "/about", icon: User },
-  { name: "Résumé", url: RESUME_URL, icon: FileText, external: true },
+  { name: "Resume", url: RESUME_URL, icon: FileText, external: true },
   { name: "Contact", url: "/contact", icon: Mail },
 ]
 

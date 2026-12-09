@@ -2,6 +2,16 @@ import { Github, Linkedin, Mail } from "lucide-react"
 
 export const RESUME_URL = "/Alex_Mettenheimer_Resume.pdf"
 
+/** Shown in the hero status line. Primary target titles first. */
+export const TARGET_ROLES = [
+  "Implementation Associate",
+  "Deployment Specialist",
+  "Customer Success Engineer",
+  "Business Operations Associate",
+]
+
+export const LOCATION = "Philadelphia, open to relocation"
+
 export const socials = [
   {
     href: "mailto:alexjmettenheimer@gmail.com",

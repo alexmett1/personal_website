@@ -6,12 +6,12 @@ export function ContactSection({ as: Tag = "h2" }: { as?: "h1" | "h2" }) {
       <div className="max-w-5xl mx-auto rounded-2xl border border-border bg-card px-6 py-12 sm:px-12 sm:py-16">
         <p className="text-xs font-medium uppercase tracking-[0.14em] text-primary mb-3">Contact</p>
         <Tag className="text-3xl sm:text-4xl font-semibold tracking-tight text-foreground">
-          Let&apos;s build something meaningful.
+          Hiring for implementation or deployment?
         </Tag>
         <p className="mt-4 text-muted-foreground leading-relaxed max-w-2xl">
-          I&apos;m interested in opportunities with early-stage startups working on
-          meaningful problems, particularly in business operations, AI implementation and
-          product operations.
+          I&apos;m looking for Implementation Associate, Deployment Specialist and Customer
+          Success Engineer roles at early-stage AI startups. I&apos;m based in
+          Philadelphia and open to relocation.
         </p>
 
         <ul className="mt-10 grid gap-3 sm:grid-cols-3">

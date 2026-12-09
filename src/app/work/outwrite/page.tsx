@@ -104,8 +104,8 @@ export default function OutwriteCaseStudy() {
 
         <Section number="1" title="The bottleneck">
           <p>
-            Outwrite is for salespeople and job seekers who write a lot of one-to-one outreach.
-            I use it to write to hiring managers.
+            Outwrite is for people who write a lot of one-to-one outreach, such as salespeople
+            and job seekers. I use it for my own outreach.
           </p>
           <p>
             The step it replaces is drafting with a standard chatbot. That output reads like

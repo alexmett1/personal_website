@@ -35,7 +35,7 @@ export const outwrite: Project = {
   guardrails:
     "Prompt rules against invented facts, quoted-detail checks, 15 style checks, and nothing sends automatically.",
   outcome:
-    "No outside users yet. By my estimate, it saves me about 2 hours a day writing to hiring managers.",
+    "No outside users yet. By my estimate, it saves me about 2 hours a day on my own outreach.",
   stack: ["Next.js", "TypeScript", "OpenAI API", "Tailwind", "Vitest"],
   liveUrl: "https://outwrite-rho.vercel.app/",
   caseStudyUrl: "/work/outwrite",

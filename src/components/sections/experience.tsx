@@ -12,7 +12,11 @@ const lumenBullets = [
   "As an SDR, booked 144 discovery meetings, hitting my 18-per-month quota every month, and generated $5K in quarterly self-sourced MRR.",
   "As an AE, ran full-cycle B2B deals from pipeline I sourced myself.",
   "Managed pipeline and revenue forecasts in Salesforce.",
+  "Role eliminated in a January 2026 reduction in force.",
 ]
+
+const linkClass =
+  "font-medium text-primary underline-offset-4 hover:underline rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
 
 export function ExperienceSection({ as = "h2" }: { as?: "h1" | "h2" }) {
   return (
@@ -22,25 +26,31 @@ export function ExperienceSection({ as = "h2" }: { as?: "h1" | "h2" }) {
 
         <div className="space-y-6">
           <article className="rounded-xl border border-border bg-card p-6 sm:p-8">
-            <p className="text-sm font-medium text-primary">2026</p>
+            <p className="text-sm font-medium text-primary">2026 – Present</p>
             <h3 className="mt-1 text-xl font-semibold text-foreground">
-              Job search and independent projects
+              Independent Projects &amp; Professional Development
             </h3>
             <div className="mt-4 space-y-3 text-muted-foreground leading-relaxed max-w-3xl">
               <p>
-                Lumen eliminated my role in a January 2026 reduction in force, after
-                I&apos;d been through six rounds of layoffs.
+                Building hands-on experience in AI implementation, workflow automation and
+                business operations through independent projects. Each one starts with a
+                specific workflow problem, then a working tool, then a test of how well it holds up.
               </p>
               <p>
-                I built{" "}
-                <Link
-                  href="/work/outwrite"
-                  className="font-medium text-primary underline-offset-4 hover:underline rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-                >
+                Recent projects:{" "}
+                <Link href="/work/outwrite" className={linkClass}>
                   Outwrite
-                </Link>{" "}
-                to write outreach to hiring managers in my own voice. By my estimate, it
-                saves me about 2 hours a day.
+                </Link>
+                , an AI-assisted outreach workspace, and a{" "}
+                <a
+                  href="https://github.com/alexmett1/deployment-case"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={linkClass}
+                >
+                  support-ticket triage case
+                </a>{" "}
+                exploring classification, operational efficiency and implementation economics.
               </p>
             </div>
           </article>

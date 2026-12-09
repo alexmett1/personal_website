@@ -1,47 +1,43 @@
 import Image from "next/image"
-import { ArrowUpRight, BookOpen, Github } from "lucide-react"
+import Link from "next/link"
+import { ArrowRight, ArrowUpRight, Github } from "lucide-react"
 import type { Project } from "@/lib/projects"
 
 const linkClass =
   "inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline underline-offset-4 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
 
 export function ProjectCard({ project }: { project: Project }) {
-  const links = [
-    project.caseStudyUrl && { href: project.caseStudyUrl, label: "Case study", icon: BookOpen },
-    { href: project.liveUrl, label: "Live demo", icon: ArrowUpRight },
-    project.githubUrl && { href: project.githubUrl, label: "GitHub", icon: Github },
-  ].filter((l): l is { href: string; label: string; icon: typeof ArrowUpRight } => Boolean(l))
+  const lines = [
+    { label: "Bottleneck", text: project.bottleneck },
+    { label: "What I built", text: project.built },
+    { label: "Guardrails", text: project.guardrails },
+    { label: "Outcome", text: project.outcome },
+  ]
+  const image = project.images?.[0]
 
   return (
-    <article className="flex flex-col rounded-xl border border-border bg-card overflow-hidden">
-      {project.image && (
+    <article className="flex flex-col rounded-xl border border-border bg-card overflow-hidden md:col-span-2 md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      {image && (
         <Image
-          src={project.image}
-          alt={`Screenshot of ${project.title}`}
-          width={1200}
-          height={750}
-          className="w-full aspect-[16/10] object-cover border-b border-border"
+          src={image.src}
+          alt={image.alt}
+          width={1465}
+          height={812}
+          sizes="(min-width: 768px) 50vw, 100vw"
+          className="w-full h-full object-cover object-left-top border-b border-border md:border-b-0 md:border-r"
         />
       )}
       <div className="flex flex-1 flex-col p-6 sm:p-8">
-        <h3 className="text-xl font-semibold text-foreground">
-          {project.title}
-        </h3>
+        <h3 className="text-xl font-semibold text-foreground">{project.title}</h3>
 
-        {project.problem ? (
-          <dl className="mt-4 space-y-4">
-            <div>
-              <dt className="text-xs font-medium uppercase tracking-[0.12em] text-muted-foreground">Problem</dt>
-              <dd className="mt-1 text-foreground leading-relaxed">{project.problem}</dd>
+        <dl className="mt-4 space-y-3">
+          {lines.map(({ label, text }) => (
+            <div key={label}>
+              <dt className="text-xs font-medium uppercase tracking-[0.12em] text-muted-foreground">{label}</dt>
+              <dd className="mt-0.5 text-foreground leading-relaxed">{text}</dd>
             </div>
-            <div>
-              <dt className="text-xs font-medium uppercase tracking-[0.12em] text-muted-foreground">Solution</dt>
-              <dd className="mt-1 text-muted-foreground leading-relaxed">{project.solution}</dd>
-            </div>
-          </dl>
-        ) : (
-          <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{project.solution}</p>
-        )}
+          ))}
+        </dl>
 
         <ul className="mt-5 flex flex-wrap gap-2" aria-label="Technologies used">
           {project.stack.map((tech) => (
@@ -52,18 +48,22 @@ export function ProjectCard({ project }: { project: Project }) {
         </ul>
 
         <div className="mt-auto pt-6 flex flex-wrap gap-x-5 gap-y-2">
-          {links.map(({ href, label, icon: Icon }) => (
-            <a
-              key={label}
-              href={href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={linkClass}
-            >
-              {label} <Icon size={14} aria-hidden="true" />
-              <span className="sr-only"> for {project.title} (opens in a new tab)</span>
+          <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className={linkClass}>
+            Try the demo <ArrowUpRight size={14} aria-hidden="true" />
+            <span className="sr-only"> of {project.title} (opens in a new tab)</span>
+          </a>
+          {project.caseStudyUrl && (
+            <Link href={project.caseStudyUrl} className={linkClass}>
+              Case study <ArrowRight size={14} aria-hidden="true" />
+              <span className="sr-only">: {project.title}</span>
+            </Link>
+          )}
+          {project.githubUrl && (
+            <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" className={linkClass}>
+              Code <Github size={14} aria-hidden="true" />
+              <span className="sr-only"> for {project.title} on GitHub (opens in a new tab)</span>
             </a>
-          ))}
+          )}
         </div>
       </div>
     </article>

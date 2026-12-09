@@ -17,8 +17,8 @@ const rows: EvidenceRow[] = [
   },
   {
     claim: "I ship working tools and test them.",
-    evidence: "Outwrite: a live demo backed by 57 automated tests. No outside users yet.",
-    href: "/#work",
+    evidence: "Outwrite case study: a live demo backed by 59 automated tests. No outside users yet.",
+    href: "/work/outwrite",
   },
   {
     claim: "I document deployments so they repeat.",

@@ -34,7 +34,7 @@ export function ExperienceSection({ as = "h2" }: { as?: "h1" | "h2" }) {
               <p>
                 I built{" "}
                 <Link
-                  href="/#work"
+                  href="/work/outwrite"
                   className="font-medium text-primary underline-offset-4 hover:underline rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 >
                   Outwrite

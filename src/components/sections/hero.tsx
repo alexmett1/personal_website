@@ -13,7 +13,7 @@ export function HeroSection() {
             Alex Mettenheimer
           </h1>
           <p className="mt-4 sm:mt-6 text-lg sm:text-xl text-foreground leading-relaxed max-w-2xl">
-            I spent 2.5 years in B2B sales at Lumen, finishing top 2 of 10 reps at
+            I spent nearly three years in B2B sales at Lumen, finishing top 2 of 10 reps at
             108% of quota. Now I build AI workflow tools, and I want to help
             customers get live on AI products.
           </p>

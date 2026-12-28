@@ -12,7 +12,7 @@ interface EvidenceRow {
 const rows: EvidenceRow[] = [
   {
     claim: "I learn the customer's workflow first.",
-    evidence: "Two and a half years of discovery calls and closing at Lumen.",
+    evidence: "Nearly three years of discovery calls and closing at Lumen.",
     href: "/#experience",
   },
   {

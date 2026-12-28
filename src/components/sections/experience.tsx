@@ -12,7 +12,7 @@ const lumenBullets = [
   "As an SDR, booked 144 discovery meetings, hitting my 18-per-month quota every month, and generated $5K in quarterly self-sourced MRR.",
   "As an AE, ran full-cycle B2B deals from pipeline I sourced myself.",
   "Managed pipeline and revenue forecasts in Salesforce.",
-  "Role eliminated in a January 2026 reduction in force.",
+  "Role eliminated in a June 2026 reduction in force.",
 ]
 
 const linkClass =
@@ -56,13 +56,13 @@ export function ExperienceSection({ as = "h2" }: { as?: "h1" | "h2" }) {
           </article>
 
           <article className="rounded-xl border border-border bg-card p-6 sm:p-8">
-            <p className="text-sm font-medium text-primary">Jul 2023 – Jan 2026</p>
+            <p className="text-sm font-medium text-primary">Jul 2023 – Jun 2026</p>
             <h3 className="mt-1 text-xl font-semibold text-foreground">Lumen Technologies</h3>
             <p className="mt-1 text-sm text-muted-foreground">
               Sales Development Representative (Jul 2023 – Mar 2024)
               <span aria-hidden="true"> → </span>
               <span className="sr-only">, then </span>
-              Acquisition Account Executive (Mar 2024 – Jan 2026)
+              Acquisition Account Executive (Mar 2024 – Jun 2026)
             </p>
 
             <dl className="mt-8 grid gap-4 sm:grid-cols-3">
